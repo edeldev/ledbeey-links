@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  html {
+    background: black;
+    color: white;
+  }
+}
+
+@layer theme {
+  :root {
+    --font-title: "Rajdhani", sans-serif;
+    --font-mono: Menlo, ui-monospace, SFMono-Regular, monospace;
+
+    --panel: #0b0b0b;
+  }
+}
+
+@layer utilities {
+  .panel {
+    background: var(--panel);
+  }
+  .font-title {
+    font-family: var(--font-title);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
