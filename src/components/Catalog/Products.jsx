@@ -1,7 +1,7 @@
 export const Products = ({ product, index }) => {
   const generateWhatsAppLink = (product) => {
     const message = `Hola, quiero comprar el siguiente producto:%0AMarca: ${product.brand}%0AColor: ${product.color}%0ATalla: ${product.size}%0ACantidad: 1%0APrecio: ${product.price}`;
-    return `https://wa.me/?text=${message}`;
+    return `https://wa.me/528123697420?text=${message}`;
   };
 
   return (
