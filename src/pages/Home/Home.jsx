@@ -25,9 +25,14 @@ export const Home = () => {
       </section>
 
       <section className="mt-10 space-y-4 w-full max-w-2xl">
-        <LinkItem link="" title="Grupo de WhatsApp" icon="group" />
         <LinkItem
-          link="https://wa.me/521234567890"
+          link="https://chat.whatsapp.com/G2391QTL4ZFJvgmktAQVd5?mode=gi_t"
+          title="Grupo de WhatsApp"
+          icon="group"
+          external
+        />
+        <LinkItem
+          link="https://wa.me/528123697420?text=Hola%2C%20me%20interesa%20un%20producto%20de%20tu%20tienda%2C%20%C2%BFme%20puedes%20dar%20m%C3%A1s%20informaci%C3%B3n%3F"
           title="WhatsApp"
           subtitle="CONTACTAME DIRECTAMENTE"
           subtitleColor="text-green-600"
