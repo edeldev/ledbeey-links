@@ -6,7 +6,7 @@ export const products = [
     brand: "Hugo",
     color: "Rojo",
     size: "M",
-    price: "$539 MXN",
+    price: "$499 MXN",
     image: "/HUGO-RED.webp",
   },
   {
@@ -16,7 +16,7 @@ export const products = [
     brand: "Boss",
     color: "Negro",
     size: "M",
-    price: "$539 MXN",
+    price: "$499 MXN",
     image: "/BOSS-BLACK.webp",
   },
   {
@@ -26,7 +26,7 @@ export const products = [
     brand: "Calvin Klein",
     color: "Rojo",
     size: "L",
-    price: "$539 MXN",
+    price: "$499 MXN",
     image: "/CALVIN-RED.webp",
   },
   {
@@ -36,7 +36,7 @@ export const products = [
     brand: "Boss",
     color: "Celeste",
     size: "L",
-    price: "$539 MXN",
+    price: "$499 MXN",
     image: "/SKYBLUE-BOSS.webp",
   },
   {
@@ -46,7 +46,7 @@ export const products = [
     brand: "Boss",
     color: "Blanco",
     size: "M",
-    price: "$539 MXN",
+    price: "$499 MXN",
     image: "/BOSS-WHITE.webp",
   },
 ];
